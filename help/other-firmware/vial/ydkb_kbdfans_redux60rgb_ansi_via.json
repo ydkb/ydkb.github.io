@@ -13,7 +13,7 @@
   "layouts": {
     "labels":[
         ["Enable RGB for", "Both", "Switches Only", "Underglow Only"],
-        ["CapsLock Color", "Red", "Orange", "Yellow", "Green", "Cyan", "Blue", "Violet", "White"]
+        ["CapsLock Color", "White", "Red", "Yellow", "Green", "Cyan", "Blue", "Violet", "Disable"]
     ], 
     "keymap": [
         [{"h":0.75,"d":true},"0,0\n\n\n0,0",{"x":-1,"c":"#777777"},"0,0",{"c":"#cccccc","h":0.75,"d":true},"0,0\n\n\n1,0",{"x":-1},"0,1","0,2","0,3","0,4","0,5","0,6","0,7","0,8","0,9","0,10","0,11","0,12",{"c":"#aaaaaa","w":2},"0,13"],
