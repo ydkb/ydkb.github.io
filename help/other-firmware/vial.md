@@ -100,6 +100,7 @@ AVA为代号Avalon的缩写，是一个新的用于设置 YDKB 键盘的在线�
 | Tofu60 3.0           | [2025-11-19_DPBJ](other-firmware/vial/ydkb_kbdfans_tofu60_3_0_vial.zip ':ignore')      | [JSON](other-firmware/vial/ydkb_kbdfans_tofu60_3_0_via.json ':ignore')      |      |
 | Tofu60 3.0 EC        | [2026-10-04_DQA4](other-firmware/vial/ydkb_kbdfans_tofu60_v3_ec_vial.zip ':ignore')      | [JSON](other-firmware/vial/ydkb_kbdfans_tofu60_v3_ec_via.json ':ignore')      |      |
 | Tofu65 3.0           | [2025-11-19_DPBJ](other-firmware/vial/ydkb_kbdfans_tofu65_3_0_vial.zip ':ignore')      | [JSON](other-firmware/vial/ydkb_kbdfans_tofu65_3_0_via.json ':ignore')      |      |
+| Tofu65 3.0 EC        | [2026-10-11_DQAB](other-firmware/vial/ydkb_kbdfans_tofu65_v3_ec_vial.zip ':ignore')      | [JSON](other-firmware/vial/ydkb_kbdfans_tofu65_v3_ec_via.json ':ignore')      |      |
 | Tofu TKL 3.0         | [2026-11-28_DQBS](other-firmware/vial/ydkb_kbdfans_tofu_tkl_3_0_vial.zip ':ignore')    | [JSON](other-firmware/vial/ydkb_kbdfans_tofu_tkl_3_0_via.json ':ignore')    |      |
 | Tofu TKL x Lucy      | [2026-12-08_DQC8](other-firmware/vial/ydkb_kbdfans_tofu_tkl_lucy_vial.zip ':ignore')    | [JSON](other-firmware/vial/ydkb_kbdfans_tofu_tkl_lucy_via.json ':ignore')    |      |
 | Tofull               | [2026-10-18_DQAI](other-firmware/vial/ydkb_kbdfans_tofull_vial.zip ':ignore')    | [JSON](other-firmware/vial/ydkb_kbdfans_tofull_via.json ':ignore')    |      |
