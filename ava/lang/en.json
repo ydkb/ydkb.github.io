@@ -27,6 +27,8 @@
 		"encoder_square sw":"Button: ",
 
 		">>> Editor <<<":" ",
+		"断开":"Disconnect",
+		"保存PDF":"Save PDF",
 		"select_key_first":"Please select the key you want to modify at first!",
 		"download file wrong":"Error downloading file, please retry after refreshing the page with Shift+F5",
 		"not a layout file":"Not a layout file",
